@@ -4,15 +4,15 @@ return {
   opts = {
     mappings = {
       -- visual mode
-      left = "<m-h>",
-      right = "<m-l>",
-      down = "<m-j>",
-      up = "<m-k>",
+      left = "<C-h>",
+      right = "<C-l>",
+      down = "<C-j>",
+      up = "<C-k>",
       -- Normal mode (current line)
-      line_left = "<M-H>",
-      line_right = "<M-L>",
-      line_down = "<M-J>",
-      line_up = "<M-K>",
+      line_left = "<C-H>",
+      line_right = "<C-L>",
+      line_down = "<C-J>",
+      line_up = "<C-K>",
     },
   },
 }

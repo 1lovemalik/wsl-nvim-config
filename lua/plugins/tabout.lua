@@ -2,7 +2,7 @@
 return {
   {
     "abecodes/tabout.nvim",
-    event = "InsertCharPre",
+    event = "InsertEnter",
     dependencies = { "nvim-treesitter/nvim-treesitter" },
     opts = {
       tabkey = "<Tab>",
@@ -21,7 +21,7 @@ return {
         { open = "[", close = "]" },
         { open = "{", close = "}" },
       },
-      ignore_beginning = false,
+      ignore_beginning = true,
       exclude = {},
     },
   },
